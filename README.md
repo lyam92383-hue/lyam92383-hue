@@ -28,7 +28,7 @@ const lyam = {
 ### 🔭 En ce moment
 
 - 🧊 Je fais grandir **Cube Hub PRO**, mon hub pour créer des apps et des SaaS avec une équipe d'IA
-- 🐧 Je construis **NovaOS**, mon propre Linux avec deux visages : un bureau façon macOS pour bosser, un mode hacker façon BlackArch
+- 🐧 Je construis **Recto**, mon propre Linux avec deux visages : un bureau façon macOS pour bosser, un mode hacker façon BlackArch
 - 🏊 Je me prépare à la **Piscine de 42**, avec une appli de suivi que je me suis fabriquée
 - 🎬 Je fais des vidéos de **motion design** pour présenter mes projets
 
